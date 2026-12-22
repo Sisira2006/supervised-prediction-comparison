@@ -80,6 +80,7 @@ Note: The dataset is used only as a machine learning teaching example, not for m
 ### Step 1: Install Python
 
 Install a compatible Python version.
+python classification.py
 
 ### Step 2: Install dependencies
 
