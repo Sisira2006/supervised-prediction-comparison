@@ -124,6 +124,36 @@ Linear Regression achieved the lowest validation MAE.
 
 Logistic Regression achieved the highest validation macro F1.
 
+### Wine Classification – Independent Task
+
+**Dataset:** Built-in Wine dataset from Scikit-learn.
+
+- Total samples: 178
+- Features: 13
+- Classes: 3
+- Development data: 80%
+- Held-out test data: 20%
+
+**Validation Results**
+
+| Model | Validation Accuracy |
+|---|---:|
+| Logistic Regression | 1.0000 |
+| KNN | 0.9722 |
+| SVM | 0.9722 |
+
+**Selected Model:** Logistic Regression
+
+**Held-out Test Results**
+
+| Metric | Result |
+|---|---:|
+| Test Accuracy | 97.22% |
+| Correct predictions | 35 out of 36 |
+| Macro F1-score | 0.97 |
+
+**Observation:** Logistic Regression achieved the highest validation accuracy and was selected for final testing. It achieved 97.22% accuracy on the held-out test dataset.
+
 ## 9. Prediction Contract
 
 A simple linear regression model was trained using numerical data.
