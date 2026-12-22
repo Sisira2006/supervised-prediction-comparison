@@ -1,0 +1,10 @@
+PREDICTION CONTRACT
+========================================
+Input shape: (2, 1)
+Predictions: [15. 17.]
+Coefficient: [2.]
+Intercept: 5.0
+
+OBSERVATION:
+The Linear Regression model learned y = 2x + 5.
+It correctly predicted 15 and 17 for inputs 5 and 6.

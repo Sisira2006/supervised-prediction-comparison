@@ -1,0 +1,12 @@
+REGRESSION MODEL COMPARISON
+========================================
+Dummy Regressor
+Mean Absolute Error: 65.53
+------------------------------
+Linear Regression
+Mean Absolute Error: 41.55
+------------------------------
+Polynomial Regression
+Mean Absolute Error: 44.03
+------------------------------
+REGRESSION COMPARISON COMPLETED

@@ -1,0 +1,57 @@
+SUPERVISED PREDICTION - GUIDED PRACTICE
+==================================================
+
+GUIDED PRACTICE 3.1
+Bill total: Regression
+Shipment late or on-time: Classification
+Without late labels, supervised classification cannot be trained.
+
+GUIDED PRACTICE 3.2
+Total rows: 120
+Development rows: 96
+Test rows: 24
+
+GUIDED PRACTICE 3.3
+Residuals: [-10, 10, -5]
+MAE: 8.33
+
+GUIDED PRACTICE 3.4
+x = 0 Prediction = 1.0
+x = 2 Prediction = 7.0
+x = 4 Prediction = 17.0
+x = 20 Prediction = 241.0
+
+GUIDED PRACTICE 3.5
+Threshold: 0.5
+Predictions: [0, 0, 1, 1]
+Correct: 2
+
+Threshold: 0.8
+Predictions: [0, 0, 0, 1]
+Correct: 3
+
+Threshold: 0.4
+Predictions: [0, 1, 1, 1]
+Correct: 3
+
+GUIDED PRACTICE 3.6
+Query: 4
+Three nearest: [(1, 3, 'B'), (1, 5, 'A'), (4, 0, 'A')]
+Note: The third-neighbour cutoff has a distance tie.
+
+Query: 4.2
+Three nearest: [(0.7999999999999998, 5, 'A'), (1.2000000000000002, 3, 'B'), (3.8, 8, 'B')]
+
+GUIDED PRACTICE 3.7
+Income range: 20000 to 100000
+Age range: 18 to 65
+Scaling helps prevent large-range features from dominating distance calculations.
+
+GUIDED PRACTICE 3.8
+Model A Mean: 0.7 Spread: 0.02
+Model B Mean: 0.79 Spread: 0.03
+Model C Mean: 0.8 Spread: 0.12
+Model B is more stable than Model C,
+although Model C has a slightly higher mean score.
+
+ALL GUIDED PRACTICE EXERCISES COMPLETED

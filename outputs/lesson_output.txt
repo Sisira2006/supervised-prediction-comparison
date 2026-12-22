@@ -1,0 +1,17 @@
+
+IRIS CLASSIFICATION
+========================================
+LogisticRegression 0.9210526315789473
+KNeighborsClassifier 0.9210526315789473
+SVC 0.9473684210526315
+
+DIABETES REGRESSION
+========================================
+MAE: 41.54850685988061
+MAE: 44.029950800754385
+
+OBSERVATIONS:
+SVC achieved the highest classification accuracy of 94.74%.
+
+Linear Regression performed better than Polynomial Regression
+because it produced a lower Mean Absolute Error.

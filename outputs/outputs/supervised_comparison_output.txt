@@ -1,0 +1,21 @@
+
+REGRESSION MODEL COMPARISON
+========================================
+mean validation MAE 66.58
+linear validation MAE 45.59
+quadratic validation MAE 50.07
+
+CLASSIFICATION MODEL COMPARISON
+========================================
+dummy validation macro F1 0.169
+logistic validation macro F1 0.963
+knn validation macro F1 0.945
+svm validation macro F1 0.954
+
+OBSERVATIONS:
+Linear Regression achieved the lowest regression MAE of 45.59.
+
+Logistic Regression achieved the highest classification
+macro F1 score of 0.963.
+
+The Dummy models provided baseline performance.
