@@ -72,6 +72,8 @@ Note: The dataset is used only as a machine learning teaching example, not for m
 - requirements.txt - Required Python packages.
 - outputs/ - Saved program outputs.
 - screenshots/ - Execution screenshots.
+- classification.py - Wine dataset classification and model evaluation.
+- classification_output.txt - Saved Wine classification results in outputs/.
 
 ## 7. Execution Instructions
 
