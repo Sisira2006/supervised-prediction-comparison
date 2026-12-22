@@ -1,24 +1,27 @@
-
 # Supervised Prediction Comparison
 
 ## 1. Project Overview
 
 This project demonstrates supervised machine learning using regression and classification algorithms.
 
-It compares different models, evaluates their performance and explores how predictions are made using labelled datasets.
+It compares different machine learning models, evaluates their performance using suitable metrics, and explores how predictions are generated from labelled datasets.
+
+The project includes a hands-on walkthrough, independent classification and regression tasks, guided exercises, prediction demonstrations, and boundary testing.
 
 ## 2. Objectives
 
-- Understand supervised learning.
-- Compare regression and classification.
+- Understand the fundamentals of supervised machine learning.
+- Differentiate between regression and classification.
 - Train and evaluate machine learning models.
-- Understand training, validation and testing.
-- Calculate prediction errors and accuracy scores.
-- Perform boundary testing.
+- Understand training, validation, and testing datasets.
+- Compare algorithms using appropriate evaluation metrics.
+- Understand prediction inputs and outputs.
+- Perform boundary and input validation testing.
+- Interpret model results and identify limitations.
 
 ## 3. Technologies Used
 
-- Python 3.13
+- Python 3.12 and 3.13
 - NumPy
 - Pandas
 - Matplotlib
@@ -29,23 +32,36 @@ It compares different models, evaluates their performance and explores how predi
 
 ## 4. Datasets Used
 
-### Classification
+### 4.1 Wine Dataset – Classification
 
-Dataset: Built-in Iris dataset from Scikit-learn.
+**Dataset:** Built-in Wine dataset from Scikit-learn.
 
-Features: Four flower measurements.
+- Total samples: 178
+- Features: 13 numerical chemical measurements
+- Target: Three wine categories
+- Number of classes: 3
 
-Target: Iris flower category.
+The dataset is used in `classification.py` for the independent classification task.
 
-### Regression
+### 4.2 Iris Dataset – Classification Walkthrough
 
-Dataset: Built-in Diabetes dataset from Scikit-learn.
+**Dataset:** Built-in Iris dataset from Scikit-learn.
 
-Features: Numerical patient-related measurements.
+- Features: Four flower measurements
+- Target: Three iris flower categories
 
-Target: A quantitative disease-progression measure.
+This dataset is used in the Sheet 3 walkthrough and model comparison exercise.
 
-Note: The dataset is used only as a machine learning teaching example, not for medical decisions.
+### 4.3 Diabetes Dataset – Regression
+
+**Dataset:** Built-in Diabetes dataset from Scikit-learn.
+
+- Features: Numerical patient-related measurements
+- Target: A quantitative disease-progression measure
+
+This dataset is used to demonstrate regression algorithms.
+
+**Note:** The Diabetes dataset is used only as a machine learning teaching example and is not intended for medical decisions.
 
 ## 5. Algorithms Used
 
@@ -62,40 +78,91 @@ Note: The dataset is used only as a machine learning teaching example, not for m
 - Polynomial Regression
 - Dummy Regressor
 
-## 6. Project Files
+StandardScaler is used inside pipelines for the scaled classification models.
 
-- lesson.py - Sheet 3 walkthrough.
-- supervised_comparison.py - Model comparison.
-- prediction_contract.py - Prediction input and output demonstration.
-- guided_practice.py - Guided exercises 3.1 to 3.8.
-- boundary_tests.py - Boundary and input validation tests.
-- requirements.txt - Required Python packages.
-- outputs/ - Saved program outputs.
-- screenshots/ - Execution screenshots.
-- classification.py - Wine dataset classification and model evaluation.
-- classification_output.txt - Saved Wine classification results in outputs/.
+## 6. Project Files and Folder Structure
 
-## 7. Execution Instructions
+```text
+supervised-prediction-comparison/
+│
+├── outputs/
+│   ├── boundary_tests_output.txt
+│   ├── classification_output.txt
+│   ├── guided_practice_output.txt
+│   ├── lesson_output.txt
+│   ├── prediction_contract_output.txt
+│   ├── regression_output.txt
+│   ├── supervised_comparison_output.txt
+│   └── walkthrough_output.txt
+│
+├── screenshots/
+│   ├── boundary_tests_output.png
+│   ├── classification_output.png
+│   ├── guided_practice_part1.png
+│   ├── guided_practice_part2.png
+│   ├── lesson_output.png
+│   ├── prediction_contract_output.png
+│   └── supervised_comparison_output.png
+│
+├── .gitignore
+├── README.md
+├── boundary_tests.py
+├── classification.py
+├── guided_practice.py
+├── lesson.py
+├── prediction_contract.py
+├── regression.py
+├── supervised_comparison.py
+├── walkthrough.py
+└── requirements.txt
+```
+
+### File Descriptions
+
+| File | Description |
+|---|---|
+| `lesson.py` | Sheet 3 hands-on code walkthrough |
+| `walkthrough.py` | Runnable walkthrough reproduction |
+| `classification.py` | Wine dataset classification and model evaluation |
+| `regression.py` | Regression model comparison |
+| `supervised_comparison.py` | Regression and classification model comparison using cross-validation |
+| `prediction_contract.py` | Prediction input and output demonstration |
+| `guided_practice.py` | Guided exercises 3.1 to 3.8 |
+| `boundary_tests.py` | Boundary and input validation tests |
+| `requirements.txt` | Required Python packages |
+| `outputs/` | Saved program outputs |
+| `screenshots/` | Execution screenshots |
+
+## 7. Installation and Execution Instructions
 
 ### Step 1: Install Python
 
-Install a compatible Python version.
-python classification.py
+Install a compatible Python 3 environment.
 
-### Step 2: Install dependencies
+### Step 2: Create and activate a virtual environment
 
-Run:
+On Windows:
 
-```bash
+```powershell
+python -m venv myenv
+myenv\Scripts\activate
+```
+
+### Step 3: Install dependencies
+
+```powershell
 pip install -r requirements.txt
 ```
 
-### Step 3: Execute Python files
+### Step 4: Run the Python programs
 
-Run the following commands:
+Execute the following commands from the project directory:
 
-```bash
+```powershell
 python lesson.py
+python walkthrough.py
+python classification.py
+python regression.py
 python supervised_comparison.py
 python prediction_contract.py
 python guided_practice.py
@@ -106,7 +173,9 @@ Google Colab can also be used to execute the programs.
 
 ## 8. Model Comparison Results
 
-### Regression
+### 8.1 Regression – Diabetes Dataset
+
+The following results were obtained using five-fold cross-validation on the development dataset.
 
 | Model | Validation MAE |
 |---|---:|
@@ -114,9 +183,11 @@ Google Colab can also be used to execute the programs.
 | Linear Regression | 45.59 |
 | Polynomial Regression | 50.07 |
 
-Linear Regression achieved the lowest validation MAE.
+**Observation:** Linear Regression achieved the lowest validation Mean Absolute Error (MAE), indicating better performance than the other two models on this comparison.
 
-### Classification
+### 8.2 Classification – Iris Dataset
+
+The following results were obtained using five-fold cross-validation on the development dataset.
 
 | Model | Validation Macro F1 |
 |---|---:|
@@ -125,11 +196,13 @@ Linear Regression achieved the lowest validation MAE.
 | KNN | 0.945 |
 | SVM | 0.954 |
 
-Logistic Regression achieved the highest validation macro F1.
+**Observation:** Logistic Regression achieved the highest validation macro F1-score.
 
-### Wine Classification – Independent Task
+### 8.3 Classification – Wine Dataset
 
-**Dataset:** Built-in Wine dataset from Scikit-learn.
+The Wine dataset was used for the independent classification task.
+
+**Dataset details:**
 
 - Total samples: 178
 - Features: 13
@@ -152,29 +225,48 @@ Logistic Regression achieved the highest validation macro F1.
 | Metric | Result |
 |---|---:|
 | Test Accuracy | 97.22% |
-| Correct predictions | 35 out of 36 |
+| Correct Predictions | 35 out of 36 |
 | Macro F1-score | 0.97 |
 
 **Observation:** Logistic Regression achieved the highest validation accuracy and was selected for final testing. It achieved 97.22% accuracy on the held-out test dataset.
 
 ## 9. Prediction Contract
 
-A simple linear regression model was trained using numerical data.
+A simple Linear Regression model was trained using a small numerical dataset.
 
-Learned relationship:
+**Learned relationship:**
 
-y = 2x + 5
+`y = 2x + 5`
 
-Predictions:
+**Prediction results:**
 
-- Input 5 gives output 15.
-- Input 6 gives output 17.
+| Input | Predicted Output |
+|---:|---:|
+| 5 | 15 |
+| 6 | 17 |
 
-## 10. Boundary Testing
+This demonstrates how a trained regression model accepts numerical inputs and produces numerical predictions.
+
+## 10. Guided Practice Exercises
+
+The project includes Guided Practice exercises 3.1 to 3.8.
+
+Topics covered:
+
+- Identifying regression and classification problems.
+- Understanding development and test data splits.
+- Calculating residuals and Mean Absolute Error.
+- Understanding polynomial predictions.
+- Applying classification probability thresholds.
+- Understanding KNN distance calculations and ties.
+- Understanding feature scaling.
+- Comparing model performance and stability.
+
+## 11. Boundary Testing
 
 Eight boundary tests were successfully executed.
 
-Test cases include:
+**Test cases:**
 
 1. Empty input.
 2. Single numerical value.
@@ -185,42 +277,49 @@ Test cases include:
 7. Infinity input.
 8. NaN input.
 
-Result: All 8 tests passed.
+**Result:** All 8 tests passed.
 
-## 11. Observations
+These tests validate the numerical input helper function and do not represent exhaustive testing of every machine learning model.
+
+## 12. Observations
 
 - Regression predicts numerical values.
-- Classification predicts categories.
-- Linear Regression performed better than Polynomial Regression on the selected validation split.
-- Logistic Regression achieved the highest macro F1 in the classification comparison.
+- Classification predicts categories or class labels.
+- Linear Regression achieved a lower validation MAE than Polynomial Regression in the selected comparison.
+- Logistic Regression achieved the highest macro F1-score in the Iris comparison.
+- Logistic Regression achieved the highest validation accuracy in the Wine classification task.
 - Feature scaling is important for distance-based and margin-based algorithms.
-- Validation results may vary with different data splits.
+- Validation results may vary depending on the dataset split and configuration.
 
-## 12. Limitations
+## 13. Limitations
 
 - Results depend on the selected datasets and split configuration.
-- Validation scores do not guarantee performance on new real-world data.
-- The project uses educational datasets.
-- Boundary tests validate the numerical input helper and do not test every machine learning model.
+- Validation scores do not guarantee performance on unseen real-world data.
+- The project uses built-in educational datasets.
+- The Diabetes dataset is not intended for medical decision-making.
+- Boundary tests validate the numerical input helper rather than every machine learning model.
+- The reported comparison results are specific to the selected experimental configuration.
 
-## 13. Data Provenance
+## 14. Data Provenance
 
-The Iris and Diabetes datasets are obtained through Scikit-learn's built-in dataset loaders.
+The Wine, Iris, and Diabetes datasets are obtained through Scikit-learn's built-in dataset loaders.
 
 No external dataset download is required.
 
-## 14. Conclusion
+## 15. Conclusion
 
-This project provided practical experience with supervised machine learning.
+This project provided practical experience with supervised machine learning using regression and classification algorithms.
 
-Different regression and classification algorithms were implemented and compared using suitable evaluation metrics.
+Different models were implemented and compared using suitable evaluation metrics. The project also demonstrated dataset splitting, feature scaling, prediction inputs and outputs, validation methods, and boundary testing.
 
-The project also demonstrated prediction inputs, model outputs, validation methods and boundary testing.
+The practical exercises helped develop an understanding of machine learning workflows and model evaluation.
 
-## 15. Author
+## 16. Author
 
-Name: Anche Sisira
+**Name:** Anche Sisira
 
-Project: Supervised Prediction Comparison
+**Project Title:** Supervised Prediction Comparison
 
-Language: Python
+**Programming Language:** Python
+
+**Repository:** https://github.com/Sisira2006/supervised-prediction-comparison
